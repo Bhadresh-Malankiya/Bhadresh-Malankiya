@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @Bhadresh-Malankiya
-- 👀 I’m interested in ...CyberSecurity and AdvanceWebDev
-- 🌱 I’m currently learning ...ReactJS
-- 💞️ I’m looking to collaborate on ...CyberSecurity
-- 📫 How to reach me ...linkedin@Bhadresh malankiya
+I'm Bhadresh, a full stack engineer from Surat, India.
 
-<!---
-Bhadresh-Malankiya/Bhadresh-Malankiya is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+For the last four years I led engineering on ExtendedForms.io (400K+ users) and built Quzo.ai, an AI exam platform. That code is private, so what you see here is mostly personal builds and experiments.
+
+Day to day I use React, Next.js, TypeScript, Node.js, Laravel, PostgreSQL, Redis and AWS.
+
+[Portfolio](https://bhadresh-malankiya.ascendxi.com) | [LinkedIn](https://www.linkedin.com/in/bhadresh-malankiya)
